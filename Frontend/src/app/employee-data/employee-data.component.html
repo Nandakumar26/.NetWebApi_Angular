@@ -1,0 +1,98 @@
+
+<div class="container mt-4">
+  <h2 class="mb-4 text-primary">Employee Management</h2>
+
+  <!-- Add Employee Button -->
+  <button class="btn btn-success mb-3"    (click)="openModal()">Add Employee</button>
+
+  <!-- Employee Table -->
+  <table class="table table-bordered table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th>ID</th>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>Gender</th>
+        <th>Email</th>
+        <th>Mobile</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="employeeTableBody">
+      <!-- Rows will be dynamically inserted -->
+       @for (item of employeesList; track $index) {
+
+        <tr>
+        <td>{{$index + 1}}</td>
+        <td>{{item.firstName}} </td>
+        <td>{{item.lastName}}</td>
+        <td>{{item.gender}}</td>
+        <td>{{item.email}}</td>
+        <td>{{item.mobile}}</td>
+        <td>
+        <button class="btn btn-warning" (click)="EditEmployee(item)" >Edit</button>
+        <button class="btn btn-danger" (click)="OnDelete(item)">Delete</button>  
+        </td>
+       </tr>
+       }       
+    </tbody>
+  </table>
+</div>
+
+<!-- Add/Edit Modal -->
+<div class="modal" #empModal tabindex="-1" aria-labelledby="employeeModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div id="employeeForm">
+        
+
+
+        <div class="modal-header">
+          <h5 class="modal-title" id="employeeModalLabel">Add Employee</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"  (click)="closeModal()"  aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <input type="hidden" id="empId">
+
+          <div class="mb-3">
+            <label for="firstName" class="form-label">First Name</label>
+            <input  type="text" [(ngModel)]="employeeobj.firstName" class="form-control" id="firstName" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="lastName" class="form-label">Last Name</label>
+            <input  type="text" [(ngModel)]="employeeobj.lastName" class="form-control" id="lastName" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Gender</label>
+            <select id="gender"  [(ngModel)]="employeeobj.gender" class="form-select" required>
+              <option value="">Select</option>
+              <option>Male</option>
+              <option>Female</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email"  [(ngModel)]="employeeobj.email"class="form-control" id="email" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="mobile" class="form-label">Mobile</label>
+            <input  type="tel" [(ngModel)]="employeeobj.mobile" class="form-control" id="mobile" pattern="[7-9][0-9]{9}" required>
+            <div class="form-text">Must be 10 digits starting with 7, 8, or 9</div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          
+
+
+          <button type="submit" class="btn btn-primary" (click)="onSave()" ata-bs-dismiss="modal" >Save</button>
+           <button type="submit" class="btn btn-primary" (click)="OnUpdate()" ata-bs-dismiss="modal" >Update</button>
+          <button type="button" class="btn btn-secondary" (click)="closeModal()" data-bs-dismiss="modal">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

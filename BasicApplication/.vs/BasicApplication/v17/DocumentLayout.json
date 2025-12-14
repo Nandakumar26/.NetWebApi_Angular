@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Desktop_D-Drive\\BasicAngularApplication\\BasicApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18042C7F-5160-49C2-9CC3-EAA2A639D2CE}|BasicApplication.csproj|d:\\desktop_d-drive\\basicangularapplication\\basicapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18042C7F-5160-49C2-9CC3-EAA2A639D2CE}|BasicApplication.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_HTH4A6B8/EmployeeInfo/True/SqlTable/dbo.EmployeeDetails.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18042C7F-5160-49C2-9CC3-EAA2A639D2CE}|BasicApplication.csproj|d:\\desktop_d-drive\\basicangularapplication\\basicapplication\\model\\employeedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18042C7F-5160-49C2-9CC3-EAA2A639D2CE}|BasicApplication.csproj|solutionrelative:model\\employeedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18042C7F-5160-49C2-9CC3-EAA2A639D2CE}|BasicApplication.csproj|d:\\desktop_d-drive\\basicangularapplication\\basicapplication\\model\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18042C7F-5160-49C2-9CC3-EAA2A639D2CE}|BasicApplication.csproj|solutionrelative:model\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18042C7F-5160-49C2-9CC3-EAA2A639D2CE}|BasicApplication.csproj|d:\\desktop_d-drive\\basicangularapplication\\basicapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{18042C7F-5160-49C2-9CC3-EAA2A639D2CE}|BasicApplication.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18042C7F-5160-49C2-9CC3-EAA2A639D2CE}|BasicApplication.csproj|d:\\desktop_d-drive\\basicangularapplication\\basicapplication\\controllers\\employeemastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18042C7F-5160-49C2-9CC3-EAA2A639D2CE}|BasicApplication.csproj|solutionrelative:controllers\\employeemastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 179,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Desktop_D-Drive\\BasicAngularApplication\\BasicApplication\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Desktop_D-Drive\\BasicAngularApplication\\BasicApplication\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T16:32:10.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeMasterController.cs",
+              "DocumentMoniker": "D:\\Desktop_D-Drive\\BasicAngularApplication\\BasicApplication\\Controllers\\EmployeeMasterController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeMasterController.cs",
+              "ToolTip": "D:\\Desktop_D-Drive\\BasicAngularApplication\\BasicApplication\\Controllers\\EmployeeMasterController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeMasterController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwFEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T22:38:06.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeDbContext.cs",
+              "DocumentMoniker": "D:\\Desktop_D-Drive\\BasicAngularApplication\\BasicApplication\\Model\\EmployeeDbContext.cs",
+              "RelativeDocumentMoniker": "Model\\EmployeeDbContext.cs",
+              "ToolTip": "D:\\Desktop_D-Drive\\BasicAngularApplication\\BasicApplication\\Model\\EmployeeDbContext.cs",
+              "RelativeToolTip": "Model\\EmployeeDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T22:28:39.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeData.cs",
+              "DocumentMoniker": "D:\\Desktop_D-Drive\\BasicAngularApplication\\BasicApplication\\Model\\EmployeeData.cs",
+              "RelativeDocumentMoniker": "Model\\EmployeeData.cs",
+              "ToolTip": "D:\\Desktop_D-Drive\\BasicAngularApplication\\BasicApplication\\Model\\EmployeeData.cs",
+              "RelativeToolTip": "Model\\EmployeeData.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwBUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T22:26:13.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Desktop_D-Drive\\BasicAngularApplication\\BasicApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Desktop_D-Drive\\BasicAngularApplication\\BasicApplication\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-09T21:04:06.079Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 81,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.EmployeeDetails [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_HTH4A6B8/EmployeeInfo/True/SqlTable/dbo.EmployeeDetails.sql",
+              "ToolTip": "dbo.EmployeeDetails [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-13T17:29:47.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
